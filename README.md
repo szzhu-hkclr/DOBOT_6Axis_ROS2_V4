@@ -31,6 +31,12 @@ DOBOT_6Axis-ROS2_V4 是 Dobot 公司基于 TCP/IP 协议开发的 ROS 软件开�
    ```
 
 2. 编译源码：  
+   - Force colcon to use optional CMake in containter:
+   ```
+   export PATH=/opt/AIRVision3D/3rdlibs/cmake-3.31.8-linux-x86_64/bin:$PATH
+   ```
+
+   - Compile:
    ```bash
    colcon build
    source install/local_setup.sh
